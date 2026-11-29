@@ -1,0 +1,4 @@
+# Task 2: four drones on a circle, an altitude wave travelling around it.
+n_drones: 4
+formation: {type: circle, center: [1.5, 1.5], circle_radius: 0.6, hover_altitude: 1.0}
+wave: {kind: altitude, amplitude: 0.3, period: 4.0, cycles: 3}   # ASSUMED wave definition - confirm with organisers

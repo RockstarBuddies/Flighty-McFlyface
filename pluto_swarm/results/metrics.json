@@ -1,0 +1,259 @@
+{
+  "disclaimer": "SIMULATION RESULTS ONLY. The simulator is a model, not the real Pluto.",
+  "task1_line": {
+    "completed": true,
+    "flight_duration_s": 30.266666666667334,
+    "wave_tracking": {
+      "rms_3d_m": 0.06018539139985416,
+      "rms_xy_m": 0.03539704336790294,
+      "rms_z_m": 0.048675770756757795,
+      "p95_3d_m": 0.10179460453882008,
+      "max_3d_m": 0.136414372741647,
+      "per_drone_rms_3d_m": [
+        0.055,
+        0.0615,
+        0.0614,
+        0.0625
+      ]
+    },
+    "whole_flight_tracking": {
+      "rms_3d_m": 0.053264705440704496,
+      "rms_xy_m": 0.03546978254846089,
+      "rms_z_m": 0.039736927053433735,
+      "p95_3d_m": 0.09380267881904267,
+      "max_3d_m": 0.136414372741647,
+      "per_drone_rms_3d_m": [
+        0.0521,
+        0.0496,
+        0.0556,
+        0.0555
+      ]
+    },
+    "hover_tracking": {
+      "rms_3d_m": 0.04062663938666897,
+      "rms_xy_m": 0.033106057042302336,
+      "rms_z_m": 0.023548095782170292,
+      "p95_3d_m": 0.06513139283421064,
+      "max_3d_m": 0.07983851602580054,
+      "per_drone_rms_3d_m": [
+        0.0366,
+        0.035,
+        0.0449,
+        0.045
+      ]
+    },
+    "shape": {
+      "line_straightness_rms_m": 0.018395412637784984,
+      "neighbour_spacing_err_rms_m": 0.03201212453049383
+    },
+    "separation": {
+      "min_separation_m": 0.5170418225457643
+    },
+    "sync": {
+      "lag_per_drone_ms": [
+        42.4,
+        56.1,
+        64.9,
+        49.9
+      ],
+      "lag_mean_ms": 53.33002455516935,
+      "neighbour_delay_error_rms_ms": 12.801661138181991,
+      "neighbour_delay_error_max_ms": 14.990651833773843,
+      "planned_neighbour_delay_s": 1.0
+    },
+    "localisation": {
+      "est_rms_xy_m": 0.014088903686946545,
+      "est_rms_z_m": 0.03046452011516207,
+      "est_p95_xy_m": 0.02465453537220038,
+      "meas_total": 5949,
+      "meas_rejected_outlier": 21,
+      "meas_rejected_invalid": 0,
+      "meas_rejected_stale": 0
+    },
+    "modes": {
+      "time_in_NOMINAL_s": 30.266666666666666,
+      "time_in_HOLD_s": 0.0,
+      "time_in_LAND_s": 0.0,
+      "time_in_KILL_s": 0.0
+    },
+    "events": {
+      "warn": 0,
+      "error": 0
+    }
+  },
+  "task2_circle": {
+    "completed": true,
+    "flight_duration_s": 30.266666666667334,
+    "wave_tracking": {
+      "rms_3d_m": 0.06018539139985429,
+      "rms_xy_m": 0.03539704336790317,
+      "rms_z_m": 0.048675770756757795,
+      "p95_3d_m": 0.10179460453882237,
+      "max_3d_m": 0.13641437274164686,
+      "per_drone_rms_3d_m": [
+        0.055,
+        0.0615,
+        0.0614,
+        0.0625
+      ]
+    },
+    "whole_flight_tracking": {
+      "rms_3d_m": 0.05326470544070456,
+      "rms_xy_m": 0.03546978254846099,
+      "rms_z_m": 0.039736927053433735,
+      "p95_3d_m": 0.0938026788190425,
+      "max_3d_m": 0.13641437274164686,
+      "per_drone_rms_3d_m": [
+        0.0521,
+        0.0496,
+        0.0556,
+        0.0555
+      ]
+    },
+    "hover_tracking": {
+      "rms_3d_m": 0.04062663938666882,
+      "rms_xy_m": 0.03310605704230215,
+      "rms_z_m": 0.023548095782170292,
+      "p95_3d_m": 0.06513139283421009,
+      "max_3d_m": 0.07983851602580314,
+      "per_drone_rms_3d_m": [
+        0.0366,
+        0.035,
+        0.0449,
+        0.045
+      ]
+    },
+    "shape": {
+      "circle_radius_dev_rms_m": 0.016940270236482213,
+      "neighbour_spacing_err_rms_m": 0.034067473907960784
+    },
+    "separation": {
+      "min_separation_m": 0.7798180249396335
+    },
+    "sync": {
+      "lag_per_drone_ms": [
+        42.4,
+        56.1,
+        64.9,
+        49.9
+      ],
+      "lag_mean_ms": 53.33002455516935,
+      "neighbour_delay_error_rms_ms": 12.801661138181991,
+      "neighbour_delay_error_max_ms": 14.990651833773843,
+      "planned_neighbour_delay_s": 1.0
+    },
+    "localisation": {
+      "est_rms_xy_m": 0.014088903686946559,
+      "est_rms_z_m": 0.03046452011516207,
+      "est_p95_xy_m": 0.024654535372200474,
+      "meas_total": 5949,
+      "meas_rejected_outlier": 21,
+      "meas_rejected_invalid": 0,
+      "meas_rejected_stale": 0
+    },
+    "modes": {
+      "time_in_NOMINAL_s": 30.266666666666666,
+      "time_in_HOLD_s": 0.0,
+      "time_in_LAND_s": 0.0,
+      "time_in_KILL_s": 0.0
+    },
+    "events": {
+      "warn": 0,
+      "error": 0
+    }
+  },
+  "drift_correction": {
+    "closed_loop_wave_rms_3d_m": 0.06018539139985429,
+    "open_loop_wave_rms_3d_m": 3.271076673132534,
+    "open_loop_final_max_error_m": 8.798637293379954
+  },
+  "repeatability_task1": {
+    "seeds": 20,
+    "success_rate": 1.0,
+    "wave_rms_3d_cm_mean": 6.145796390448245,
+    "wave_rms_3d_cm_std": 0.2956909277887712,
+    "wave_rms_3d_cm_worst": 6.9531176341145695,
+    "wave_max_3d_cm_worst": 16.849105035267893,
+    "min_separation_m_worst": 0.46058692219750685
+  },
+  "repeatability_task2": {
+    "seeds": 20,
+    "success_rate": 1.0,
+    "wave_rms_3d_cm_mean": 6.145796390448246,
+    "wave_rms_3d_cm_std": 0.2956909277887796,
+    "wave_rms_3d_cm_worst": 6.953117634114589,
+    "wave_max_3d_cm_worst": 16.849105035267947,
+    "min_separation_m_worst": 0.6076257620637797
+  },
+  "fault_scenarios": {
+    "A. 0.4 s camera dropout on drone 1 (at t=12 s)": {
+      "modes_visited": [
+        "HOLD",
+        "NOMINAL"
+      ],
+      "completed": true,
+      "wave_rms_3d_m": 0.06306313297915699,
+      "final_max_height_m": 0.0,
+      "events_error": [],
+      "max_horizontal_excursion_from_slot_m": 0.10267877803733806
+    },
+    "B. 8 s camera loss on drone 1 (at t=12 s)": {
+      "modes_visited": [
+        "HOLD",
+        "LAND",
+        "NOMINAL"
+      ],
+      "completed": true,
+      "wave_rms_3d_m": 0.19206389521156972,
+      "final_max_height_m": 0.0,
+      "events_error": [
+        "drone 1: localisation/communication lost",
+        "HOLD -> LAND: drone(s) [1] lost",
+        "controlled landing started (drone(s) [1] lost)"
+      ],
+      "max_horizontal_excursion_from_slot_m": 0.8888858679603949
+    },
+    "C. Wi-Fi link to drone 2 lost for 8 s (at t=12 s)": {
+      "modes_visited": [
+        "LAND",
+        "NOMINAL"
+      ],
+      "completed": true,
+      "wave_rms_3d_m": 0.6850538035305916,
+      "final_max_height_m": 0.0,
+      "events_error": [
+        "drone 2: localisation/communication lost",
+        "NOMINAL -> LAND: drone(s) [2] lost",
+        "controlled landing started (drone(s) [2] lost)",
+        "drone 2 breached geofence at (0.25,0.91,2.03)",
+        "drone 2 breached geofence at (-0.00,0.95,1.54)",
+        "drone 2: localisation/communication lost"
+      ],
+      "max_horizontal_excursion_from_slot_m": 2.0835178684066564
+    },
+    "D. 3 s sideways disturbance on drone 0 (1 m/s^2)": {
+      "modes_visited": [
+        "NOMINAL"
+      ],
+      "completed": true,
+      "wave_rms_3d_m": 0.08322397582498796,
+      "final_max_height_m": 0.0,
+      "events_error": [],
+      "max_horizontal_excursion_from_slot_m": 0.35599575101429076
+    },
+    "E. Operator emergency stop at t=12 s": {
+      "modes_visited": [
+        "KILL",
+        "NOMINAL"
+      ],
+      "completed": true,
+      "wave_rms_3d_m": 0.058842477190813744,
+      "final_max_height_m": 1.3838006010052146,
+      "events_error": [
+        "NOMINAL -> KILL: operator emergency stop",
+        "EMERGENCY STOP: motors cut"
+      ],
+      "max_horizontal_excursion_from_slot_m": 0.10267877803733806
+    }
+  }
+}

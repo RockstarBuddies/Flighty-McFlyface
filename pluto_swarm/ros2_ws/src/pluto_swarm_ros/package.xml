@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>pluto_swarm_ros</name>
+  <version>0.1.0</version>
+  <description>Thin ROS 2 wrapper around the Pluto swarm platform (formations with wave motion).</description>
+  <maintainer email="team@example.com">Team</maintainer>
+  <license>MIT</license>
+  <depend>rclpy</depend>
+  <depend>std_msgs</depend>
+  <depend>std_srvs</depend>
+  <depend>geometry_msgs</depend>
+  <export><build_type>ament_python</build_type></export>
+</package>

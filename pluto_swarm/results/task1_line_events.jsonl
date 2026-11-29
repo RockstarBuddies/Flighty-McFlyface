@@ -1,0 +1,4 @@
+{"t": 0.0, "level": "INFO", "source": "preflight", "msg": "PRE-FLIGHT OK"}
+{"t": 0.1, "level": "INFO", "source": "swarm", "msg": "armed 4 drones, plan clock started"}
+{"t": 29.1, "level": "INFO", "source": "swarm", "msg": "firmware landing: plan complete"}
+{"t": 30.367, "level": "INFO", "source": "swarm", "msg": "landed, disarmed"}

@@ -1,0 +1,5 @@
+# Task 1: four drones in a straight line, an altitude wave passing along the line.
+# Anything not listed here uses the defaults in swarm/config.py.
+n_drones: 4
+formation: {type: line, center: [1.5, 1.5], line_axis: y, line_spacing: 0.6, hover_altitude: 1.0}
+wave: {kind: altitude, amplitude: 0.3, period: 4.0, cycles: 3}   # ASSUMED wave definition - confirm with organisers

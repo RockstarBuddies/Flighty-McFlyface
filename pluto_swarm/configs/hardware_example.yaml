@@ -1,0 +1,38 @@
+# Template for REAL drones. Every value marked CHANGE must be replaced with what Drona Aviation / your
+# arena actually provides - the values below are placeholders, not measurements.
+n_drones: 4
+drones:                       # CHANGE: IPs supplied by Drona (drones in station mode on the shared router)
+  - {id: 0, ip: 192.168.1.101, marker_id: 0}
+  - {id: 1, ip: 192.168.1.102, marker_id: 1}
+  - {id: 2, ip: 192.168.1.103, marker_id: 2}
+  - {id: 3, ip: 192.168.1.104, marker_id: 3}
+arena:                        # CHANGE: measured flying area in the camera's arena frame (metres)
+  x_min: 0.0
+  x_max: 3.0
+  y_min: 0.0
+  y_max: 3.0
+  z_max: 2.0
+  planning_margin: 0.3
+formation: {type: circle, center: [1.5, 1.5], circle_radius: 0.6, hover_altitude: 1.0}
+wave: {kind: altitude, amplitude: 0.25, period: 5.0, cycles: 2}   # start gentler than the simulation
+limits: {min_separation: 0.4, max_speed: 0.8, max_accel: 1.5}
+timing:
+  takeoff_mode: firmware      # use the drone's own auto-takeoff; "stick" climbs with the throttle stick instead
+control:
+  max_tilt_deg: 10.0          # CHANGE after identifying the real stick->tilt mapping (README, First hardware session)
+  v_max_xy: 0.5
+vision:
+  source: "0"                 # CHANGE: camera index or URL
+  calibration_file: configs/camera.json
+  dictionary: DICT_4X4_50     # marker ids must exist in the dictionary (0-49 for DICT_4X4_50)
+  marker_height: 0.03
+  camera_latency: 0.08        # CHANGE: measure it
+  floor_markers:              # CHANGE: printed floor markers at surveyed positions (id: [x, y, z])
+    20: [0.3, 0.3, 0.0]
+    21: [2.7, 0.3, 0.0]
+    22: [2.7, 2.7, 0.0]
+    23: [0.3, 2.7, 0.0]
+    24: [1.5, 1.5, 0.0]
+hardware:
+  port: 23
+  altitude_latency: 0.05      # CHANGE: measure it
